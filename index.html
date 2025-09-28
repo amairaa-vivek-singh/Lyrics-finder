@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BoomBoxed-Unbox the lyrics</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="logo">
+          <ion-icon name="cube-outline"></ion-icon>
+          <h1>BoomBoxed</h1>
+        </div>
+      </header>
+      <main class="main">
+        <section class="search-section">
+          <div class="search-card">
+            <h2>Find your song !</h2>
+            <p>Search from you favourite artist !</p>
+            <form action="" class="search-form">
+              <div class="input-group">
+                <div class="input-wrapper">
+                  <ion-icon name="musical-notes"></ion-icon>
+                  <input
+                    type="text"
+                    id="song"
+                    class="song"
+                    placeholder="Enter song name"
+                    required
+                  />
+                </div>
+                <div class="input-wrapper">
+                  <ion-icon name="person"></ion-icon>
+                  <input
+                    type="text"
+                    id="artist"
+                    class="artist"
+                    placeholder="Enter artist name"
+                    required
+                  />
+                </div>
+              </div>
+              <button class="search-btn">
+                <ion-icon name="search"></ion-icon>get lyrics
+              </button>
+            </form>
+          </div>
+        </section>
+        <section class="lyrics-section" id="lyrics-section">
+          <div class="lyrics-card">
+            <div class="lyrics-header">
+              <h3 id="song-info">Song Lyrics</h3>
+              <button class="close-btn" id="close-btn">
+                <i class="fas fa-times"></i>
+              </button>
+            </div>
+            <div class="lyrics-content">
+              <pre class="lyrics" id="lyrics-text"></pre>
+            </div>
+          </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts-section">
+          <div class="chart-card">
+            <h3><i class="fas fa-fire"></i> Trending</h3>
+            <ul class="chart-list most-searched-list"></ul>
+          </div>
+          <div class="chart-card">
+            <h3><i class="fas fa-star"></i> New Releases</h3>
+            <ul class="chart-list newly-added-list"></ul>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
